@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# estado del optimizador para reanudar entrenamientos: no se versiona
+estado.pt
+outputs/logs/
+*.zip

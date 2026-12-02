@@ -1,0 +1,13 @@
+,0
+n_items,752.0
+usuarios_train,14400.0
+usuarios_val,1600.0
+usuarios_test,1600.0
+interacciones_train,1615959.0
+episodios_train,73827.0
+episodios_val,8275.0
+rating_medio_train,3.2152356588255024
+corr_popularidad_rating,-0.04198655008921006
+corr_grupos_media,0.5819241933503122
+retorno_medio_episodio,64.29808877510938
+retorno_max_episodio,97.0

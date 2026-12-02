@@ -1,0 +1,8 @@
+# Versiones exactas del entorno en el que se corrieron todos los experimentos
+# (Python 3.13.18, CPU, 2 núcleos). Con las versiones mínimas indicadas al lado
+# el código también funciona.
+torch==2.15.0        # mínimo probado: 2.3
+numpy==2.5.3         # mínimo probado: 2.0
+pandas==3.0.5        # mínimo probado: 2.2
+matplotlib==3.11.2   # mínimo probado: 3.8
+pytest==9.1.1        # sólo para correr los tests del protocolo

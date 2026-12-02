@@ -1,0 +1,257 @@
+politica,condicion,group,normalized
+DT,oculto,0,0.7158169498057187
+DT,oculto,1,0.7009343560576907
+DT,oculto,2,0.6228319602870799
+DT,oculto,3,0.6117247045830405
+DT,oculto,4,0.6388234104302628
+DT,oculto,5,0.6897140983565008
+DT,oculto,6,0.6443320123258244
+DT,oculto,7,0.5436236549630958
+DT,visible,0,0.7412672889547838
+DT,visible,1,0.7190414971149489
+DT,visible,2,0.6282026647559639
+DT,visible,3,0.6388837035577916
+DT,visible,4,0.6511348391104944
+DT,visible,5,0.7071029900657019
+DT,visible,6,0.6632886947317452
+DT,visible,7,0.5733608702035968
+DT,warmup5_oculto,0,0.7649109702819485
+DT,warmup5_oculto,1,0.7234644837978318
+DT,warmup5_oculto,2,0.632020757825032
+DT,warmup5_oculto,3,0.6367391326733742
+DT,warmup5_oculto,4,0.6817286520670184
+DT,warmup5_oculto,5,0.714919296536712
+DT,warmup5_oculto,6,0.657475218190666
+DT,warmup5_oculto,7,0.5623798122514564
+DT,warmup5_visible,0,0.7753291330999051
+DT,warmup5_visible,1,0.7384328441244922
+DT,warmup5_visible,2,0.6395681731357072
+DT,warmup5_visible,3,0.6506088289107753
+DT,warmup5_visible,4,0.683179261106976
+DT,warmup5_visible,5,0.72691593707395
+DT,warmup5_visible,6,0.6739201787063079
+DT,warmup5_visible,7,0.5863874887347671
+IQL máx Q,oculto,0,0.6929226853091066
+IQL máx Q,oculto,1,0.6658305903566099
+IQL máx Q,oculto,2,0.6327718964304007
+IQL máx Q,oculto,3,0.619500362881383
+IQL máx Q,oculto,4,0.6508515759028809
+IQL máx Q,oculto,5,0.6392334096452533
+IQL máx Q,oculto,6,0.6583330743060426
+IQL máx Q,oculto,7,0.588749580147053
+IQL máx Q,visible,0,0.7717518434177486
+IQL máx Q,visible,1,0.7521121376550958
+IQL máx Q,visible,2,0.6690963144260541
+IQL máx Q,visible,3,0.6765997059726628
+IQL máx Q,visible,4,0.7966825986750429
+IQL máx Q,visible,5,0.7707513646148835
+IQL máx Q,visible,6,0.7439561472860997
+IQL máx Q,visible,7,0.6164658680107039
+IQL máx Q,warmup5_oculto,0,0.6957562388068245
+IQL máx Q,warmup5_oculto,1,0.7026920337282254
+IQL máx Q,warmup5_oculto,2,0.6436072495972908
+IQL máx Q,warmup5_oculto,3,0.6484863724274015
+IQL máx Q,warmup5_oculto,4,0.678372964422007
+IQL máx Q,warmup5_oculto,5,0.6889166150522149
+IQL máx Q,warmup5_oculto,6,0.686831938614075
+IQL máx Q,warmup5_oculto,7,0.6080564594031518
+IQL máx Q,warmup5_visible,0,0.7757725434020625
+IQL máx Q,warmup5_visible,1,0.7585517996542412
+IQL máx Q,warmup5_visible,2,0.6734287733355279
+IQL máx Q,warmup5_visible,3,0.6841707119166974
+IQL máx Q,warmup5_visible,4,0.8140227431129624
+IQL máx Q,warmup5_visible,5,0.779627027000443
+IQL máx Q,warmup5_visible,6,0.7507201402636988
+IQL máx Q,warmup5_visible,7,0.6229663750220941
+IQL π,oculto,0,0.7562481433526157
+IQL π,oculto,1,0.6972356880566348
+IQL π,oculto,2,0.6269889390699661
+IQL π,oculto,3,0.6110033644286482
+IQL π,oculto,4,0.7079740798906885
+IQL π,oculto,5,0.6967078817314633
+IQL π,oculto,6,0.6875603744068929
+IQL π,oculto,7,0.5678763668710186
+IQL π,visible,0,0.7534107519251827
+IQL π,visible,1,0.7359942097422896
+IQL π,visible,2,0.660087009907787
+IQL π,visible,3,0.6541818326906301
+IQL π,visible,4,0.7700810708828566
+IQL π,visible,5,0.7454453588051068
+IQL π,visible,6,0.7407441466318782
+IQL π,visible,7,0.6074633062183481
+IQL π,warmup5_oculto,0,0.759153861168201
+IQL π,warmup5_oculto,1,0.7012868653260899
+IQL π,warmup5_oculto,2,0.637704538152419
+IQL π,warmup5_oculto,3,0.6256621009446991
+IQL π,warmup5_oculto,4,0.720267526576135
+IQL π,warmup5_oculto,5,0.70784639472756
+IQL π,warmup5_oculto,6,0.6973686034665928
+IQL π,warmup5_oculto,7,0.594137519919047
+IQL π,warmup5_visible,0,0.7546834414770531
+IQL π,warmup5_visible,1,0.7462155736184526
+IQL π,warmup5_visible,2,0.6637120259021808
+IQL π,warmup5_visible,3,0.6635645910591816
+IQL π,warmup5_visible,4,0.772727600454045
+IQL π,warmup5_visible,5,0.7523809347321521
+IQL π,warmup5_visible,6,0.7506659735797768
+IQL π,warmup5_visible,7,0.6172523640615143
+group_mean,oculto,0,0.7719388801362445
+group_mean,oculto,1,0.7138150211212464
+group_mean,oculto,2,0.6367329753232949
+group_mean,oculto,3,0.6474952881666676
+group_mean,oculto,4,0.7137439461448613
+group_mean,oculto,5,0.7351189989301288
+group_mean,oculto,6,0.6969959412094169
+group_mean,oculto,7,0.5926512124680935
+group_mean,visible,0,0.7934851989171143
+group_mean,visible,1,0.7669672343152395
+group_mean,visible,2,0.6789465605521846
+group_mean,visible,3,0.6833391623599678
+group_mean,visible,4,0.8537998645670144
+group_mean,visible,5,0.7796878172350058
+group_mean,visible,6,0.7666293500596238
+group_mean,visible,7,0.6155008596354434
+group_mean,warmup5_oculto,0,0.7860739664836577
+group_mean,warmup5_oculto,1,0.729302020229901
+group_mean,warmup5_oculto,2,0.6603431942111658
+group_mean,warmup5_oculto,3,0.6582048689899817
+group_mean,warmup5_oculto,4,0.733213999764406
+group_mean,warmup5_oculto,5,0.7407390378018169
+group_mean,warmup5_oculto,6,0.7233347758497952
+group_mean,warmup5_oculto,7,0.6074961181614964
+group_mean,warmup5_visible,0,0.7924761047444535
+group_mean,warmup5_visible,1,0.7762703500968265
+group_mean,warmup5_visible,2,0.6842960424707862
+group_mean,warmup5_visible,3,0.693937438056309
+group_mean,warmup5_visible,4,0.8521443605522804
+group_mean,warmup5_visible,5,0.7863893077185697
+group_mean,warmup5_visible,6,0.7798390163620502
+group_mean,warmup5_visible,7,0.6276420774569137
+group_posterior,oculto,0,0.7694784817467019
+group_posterior,oculto,1,0.7282522955132307
+group_posterior,oculto,2,0.6381980192575468
+group_posterior,oculto,3,0.6511577855942429
+group_posterior,oculto,4,0.8013796349534344
+group_posterior,oculto,5,0.7335285389018328
+group_posterior,oculto,6,0.7274600262062108
+group_posterior,oculto,7,0.6054364633780469
+group_posterior,visible,0,0.7934851989171143
+group_posterior,visible,1,0.7669672343152395
+group_posterior,visible,2,0.6789465605521846
+group_posterior,visible,3,0.6833391623599678
+group_posterior,visible,4,0.8537998645670144
+group_posterior,visible,5,0.7796878172350058
+group_posterior,visible,6,0.7666293500596238
+group_posterior,visible,7,0.6155008596354434
+group_posterior,warmup5_oculto,0,0.7846042444025226
+group_posterior,warmup5_oculto,1,0.7537831439280969
+group_posterior,warmup5_oculto,2,0.6572062406386051
+group_posterior,warmup5_oculto,3,0.6811836403837994
+group_posterior,warmup5_oculto,4,0.821195168549238
+group_posterior,warmup5_oculto,5,0.7584335025608033
+group_posterior,warmup5_oculto,6,0.7550965542101378
+group_posterior,warmup5_oculto,7,0.622021326957178
+group_posterior,warmup5_visible,0,0.7924761047444535
+group_posterior,warmup5_visible,1,0.7762703500968265
+group_posterior,warmup5_visible,2,0.6842960424707862
+group_posterior,warmup5_visible,3,0.693937438056309
+group_posterior,warmup5_visible,4,0.8521443605522804
+group_posterior,warmup5_visible,5,0.7863893077185697
+group_posterior,warmup5_visible,6,0.7798390163620502
+group_posterior,warmup5_visible,7,0.6276420774569137
+item_mean,oculto,0,0.7719388801362445
+item_mean,oculto,1,0.7138150211212464
+item_mean,oculto,2,0.6367329753232949
+item_mean,oculto,3,0.6474952881666676
+item_mean,oculto,4,0.7137439461448613
+item_mean,oculto,5,0.7351189989301288
+item_mean,oculto,6,0.6969959412094169
+item_mean,oculto,7,0.5926512124680935
+item_mean,visible,0,0.7719388801362445
+item_mean,visible,1,0.7138150211212464
+item_mean,visible,2,0.6367329753232949
+item_mean,visible,3,0.6474952881666676
+item_mean,visible,4,0.7137439461448613
+item_mean,visible,5,0.7351189989301288
+item_mean,visible,6,0.6969959412094169
+item_mean,visible,7,0.5926512124680935
+item_mean,warmup5_oculto,0,0.7860739664836577
+item_mean,warmup5_oculto,1,0.729302020229901
+item_mean,warmup5_oculto,2,0.6603431942111658
+item_mean,warmup5_oculto,3,0.6582048689899817
+item_mean,warmup5_oculto,4,0.733213999764406
+item_mean,warmup5_oculto,5,0.7407390378018169
+item_mean,warmup5_oculto,6,0.7233347758497952
+item_mean,warmup5_oculto,7,0.6074961181614964
+item_mean,warmup5_visible,0,0.7860739664836577
+item_mean,warmup5_visible,1,0.729302020229901
+item_mean,warmup5_visible,2,0.6603431942111658
+item_mean,warmup5_visible,3,0.6582048689899817
+item_mean,warmup5_visible,4,0.733213999764406
+item_mean,warmup5_visible,5,0.7407390378018169
+item_mean,warmup5_visible,6,0.7233347758497952
+item_mean,warmup5_visible,7,0.6074961181614964
+popularity,oculto,0,-0.17378825799957542
+popularity,oculto,1,-0.1118304986814621
+popularity,oculto,2,-0.023470646929708492
+popularity,oculto,3,-0.08467144271209741
+popularity,oculto,4,-0.0698515765659493
+popularity,oculto,5,0.044560258806243015
+popularity,oculto,6,-0.042696040340372464
+popularity,oculto,7,0.0013008981194168835
+popularity,visible,0,-0.17378825799957542
+popularity,visible,1,-0.1118304986814621
+popularity,visible,2,-0.023470646929708492
+popularity,visible,3,-0.08467144271209741
+popularity,visible,4,-0.0698515765659493
+popularity,visible,5,0.044560258806243015
+popularity,visible,6,-0.042696040340372464
+popularity,visible,7,0.0013008981194168835
+popularity,warmup5_oculto,0,-0.27443397991768637
+popularity,warmup5_oculto,1,-0.16326273831558116
+popularity,warmup5_oculto,2,-0.11172810415414407
+popularity,warmup5_oculto,3,-0.07891167062106667
+popularity,warmup5_oculto,4,-0.16021494516594817
+popularity,warmup5_oculto,5,0.011637109650237738
+popularity,warmup5_oculto,6,-0.14794260005016058
+popularity,warmup5_oculto,7,-0.011739198477732016
+popularity,warmup5_visible,0,-0.27443397991768637
+popularity,warmup5_visible,1,-0.16326273831558116
+popularity,warmup5_visible,2,-0.11172810415414407
+popularity,warmup5_visible,3,-0.07891167062106667
+popularity,warmup5_visible,4,-0.16021494516594817
+popularity,warmup5_visible,5,0.011637109650237738
+popularity,warmup5_visible,6,-0.14794260005016058
+popularity,warmup5_visible,7,-0.011739198477732016
+random,oculto,0,-0.011373280224355613
+random,oculto,1,-0.014129675993004069
+random,oculto,2,0.019284280223901204
+random,oculto,3,-0.0029671123863014375
+random,oculto,4,0.0023855514376649404
+random,oculto,5,-0.020804524735396464
+random,oculto,6,0.017698774175768414
+random,oculto,7,-0.000526763548311314
+random,visible,0,-0.011373280224355613
+random,visible,1,-0.014129675993004069
+random,visible,2,0.019284280223901204
+random,visible,3,-0.0029671123863014375
+random,visible,4,0.0023855514376649404
+random,visible,5,-0.020804524735396464
+random,visible,6,0.017698774175768414
+random,visible,7,-0.000526763548311314
+random,warmup5_oculto,0,-0.00699782934241583
+random,warmup5_oculto,1,0.0014691848464896623
+random,warmup5_oculto,2,-0.0013388833567813318
+random,warmup5_oculto,3,0.006351083580770344
+random,warmup5_oculto,4,0.005822177070660625
+random,warmup5_oculto,5,0.007343096899049991
+random,warmup5_oculto,6,0.013858596409325429
+random,warmup5_oculto,7,-0.0014977215616267794
+random,warmup5_visible,0,-0.00699782934241583
+random,warmup5_visible,1,0.0014691848464896623
+random,warmup5_visible,2,-0.0013388833567813318
+random,warmup5_visible,3,0.006351083580770344
+random,warmup5_visible,4,0.005822177070660625
+random,warmup5_visible,5,0.007343096899049991
+random,warmup5_visible,6,0.013858596409325429
+random,warmup5_visible,7,-0.0014977215616267794

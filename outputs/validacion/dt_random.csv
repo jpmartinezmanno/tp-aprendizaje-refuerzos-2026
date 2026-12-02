@@ -1,0 +1,17 @@
+retorno_pedido,condicion,warmup,group_visible,normalized,retorno_obtenido,retorno_controlado,corrida
+46,oculto,0,False,-0.45359166845792925,52.92,52.92,dt_random_s0
+46,visible,0,True,-0.5044646220566814,51.58,51.58,dt_random_s0
+57,oculto,0,False,-0.26021871412634445,58.97,58.97,dt_random_s0
+57,visible,0,True,-0.2762826486079621,58.705,58.705,dt_random_s0
+65,oculto,0,False,-0.05889453072425487,64.78,64.78,dt_random_s0
+65,visible,0,True,-0.06535480826491803,64.83,64.83,dt_random_s0
+73,oculto,0,False,0.14709938952625326,70.385,70.385,dt_random_s0
+73,visible,0,True,0.14732053363856829,70.8,70.8,dt_random_s0
+81,oculto,0,False,0.33993844184496297,75.495,75.495,dt_random_s0
+81,visible,0,True,0.3540286844321743,76.16,76.16,dt_random_s0
+89,oculto,0,False,0.48594538578527163,78.925,78.925,dt_random_s0
+89,visible,0,True,0.5101973924558811,79.745,79.745,dt_random_s0
+95,oculto,0,False,0.5314556018822878,79.89,79.89,dt_random_s0
+95,visible,0,True,0.5488813908552017,80.425,80.425,dt_random_s0
+100,oculto,0,False,0.5385060456520187,80.04,80.04,dt_random_s0
+100,visible,0,True,0.5593448312879847,80.65,80.65,dt_random_s0
